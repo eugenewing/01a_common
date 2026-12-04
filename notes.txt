@@ -13,5 +13,3 @@ mklink /d "E:\Program Files\qedit_uni\notes" "E:\Projects\psobb_qst_upgrade\note
 rmdir "E:\Program Files\qedit_uni\notes"
 mklink /d "F:\Program Files\qedit_uni\notes" "F:\Projects\psobb_qst_upgrade\notes"
 rmdir "F:\Program Files\qedit_uni\notes"
-
-ты главный разработчик. я твой заказчик. работаем в папке "". прочти файлы PROJECT_CONTEXT.md, NEXT_STEPS.md. и подтверди что ты все понял
